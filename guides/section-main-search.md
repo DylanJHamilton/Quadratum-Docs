@@ -12,6 +12,18 @@ Store essentials.
 4. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 5. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Editorial results layout
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_layout`. Type: `checkbox`.
+
+</details>
+
 ## File reference
 
 `sections/main-search.liquid`

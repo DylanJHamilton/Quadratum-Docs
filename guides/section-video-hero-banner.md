@@ -10,6 +10,30 @@ Banners and imagery.
 2. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 3. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Playback control background
+
+Choose the value described below and preview the result.
+
+Default: `#111111`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `playback_background`. Type: `color`.
+
+</details>
+
+### Playback control text
+
+Choose the value described below and preview the result.
+
+Default: `#ffffff`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `playback_text`. Type: `color`.
+
+</details>
+
 ### Video source
 
 Choose one of the supported options below for video source. Only the selected option applies; other settings can further customize its appearance.
@@ -264,6 +288,34 @@ Setting: `cta1_link`. Type: `text`.
 
 </details>
 
+### Primary button style
+
+Choose a solid button, outlined button, or underlined text link.
+
+Default: `solid`.
+
+Options: Solid, Outline, Text link.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `cta1_style`. Type: `select`.
+
+`solid`, `outline`, `link`
+
+</details>
+
+### Primary button color
+
+Check the button against both bright and dark frames of the video.
+
+Leave blank to use the banner text color.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `cta1_color`. Type: `color`.
+
+</details>
+
 ### Secondary button text
 
 Enter the secondary button text. Replace sample wording with your own content; leave optional fields empty when you do not need them.
@@ -283,6 +335,34 @@ Enter the secondary button link. Replace sample wording with your own content; l
 <details><summary>Reference for connected builders</summary>
 
 Setting: `cta2_link`. Type: `text`.
+
+</details>
+
+### Secondary button style
+
+Choose a solid button, outlined button, or underlined text link.
+
+Default: `outline`.
+
+Options: Solid, Outline, Text link.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `cta2_style`. Type: `select`.
+
+`solid`, `outline`, `link`
+
+</details>
+
+### Secondary button color
+
+Check the button against both bright and dark frames of the video.
+
+Leave blank to use the banner text color.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `cta2_color`. Type: `color`.
 
 </details>
 

@@ -139,6 +139,8 @@ Setting: `hero_subheading`. Type: `textarea`.
 
 </details>
 
+## Hero media
+
 ### Hero image
 
 Select or upload an image. Add descriptive alt text and set its focal point in Shopify Files. Check the crop on both desktop and mobile; the image does not change the original file.
@@ -188,6 +190,8 @@ Enter the object position (e.g., 'center 30%'). Replace sample wording with your
 Setting: `hero_object_position`. Type: `text`.
 
 </details>
+
+## Hero overlay
 
 ### Hero overlay color
 
@@ -242,6 +246,8 @@ Setting: `hero_text_tone`. Type: `select`.
 `auto`, `light`, `dark`
 
 </details>
+
+## Hero layout
 
 ### Hero content position
 
@@ -547,7 +553,7 @@ Drag the control to adjust row height (mobile). Use only the range and increment
 
 Default: `160`.
 
-Range: 120 to 260 px; step 4.
+Range: 120 to 380 px; step 4.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -806,6 +812,22 @@ Default: `False`.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `send_events`. Type: `checkbox`.
+
+</details>
+
+### Tile content layout
+
+Choose the value described below and preview the result.
+
+Default: `overlay`.
+
+Options: Over image, Below image.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `tile_content_layout`. Type: `select`.
+
+`overlay`, `below`
 
 </details>
 
@@ -1204,6 +1226,18 @@ Range: 1 to 3 ; step 1.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `span_rows_d`. Type: `range`.
+
+</details>
+
+#### Image URL fallback
+
+
+
+Optional hosted image when no image picker asset is available.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `background_image_url`. Type: `url`.
 
 </details>
 

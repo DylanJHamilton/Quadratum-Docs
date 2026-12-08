@@ -371,6 +371,18 @@ Setting: `policies_text`. Type: `text`.
 
 </details>
 
+### Policy text and links
+
+Choose the value described below and preview the result.
+
+When filled, replaces the plain policy line.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `policies_richtext`. Type: `inline_richtext`.
+
+</details>
+
 ## Under add to cart
 
 ### Enable under-ATC area
@@ -398,6 +410,8 @@ Range: 6 to 24 ; step 1.
 Setting: `under_atc_gap`. Type: `range`.
 
 </details>
+
+## Supporting banners
 
 ### Show banner slots (settings)
 
@@ -513,6 +527,8 @@ Setting: `show_under_banners_blocks`. Type: `checkbox`.
 
 </details>
 
+## Trust badges
+
 ### Show trust slots (settings)
 
 Turn on “Show trust slots (settings)” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
@@ -626,6 +642,8 @@ Default: `False`.
 Setting: `show_trust_blocks`. Type: `checkbox`.
 
 </details>
+
+## Product questions
 
 ### Show FAQ blocks
 
@@ -1231,222 +1249,6 @@ Setting: `summary_aria_label`. Type: `text`.
 
 </details>
 
-## Add-ons — wishlist
-
-### Enable wishlist button
-
-Turn on “Enable wishlist button” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
-
-Default: `False`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `enable_wishlist`. Type: `checkbox`.
-
-</details>
-
-### Wishlist style
-
-Choose one of the supported options below for wishlist style. Only the selected option applies; other settings can further customize its appearance.
-
-Default: `icon`.
-
-Options: Icon, Button.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_style`. Type: `select`.
-
-`icon`, `button`
-
-</details>
-
-### Wishlist label
-
-Enter the wishlist label. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `Add to wishlist`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_label`. Type: `text`.
-
-</details>
-
-### Wishlist position
-
-Choose one of the supported options below for wishlist position. Only the selected option applies; other settings can further customize its appearance.
-
-Default: `near_title`.
-
-Options: Near title, Near price, Near add to cart.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_position`. Type: `select`.
-
-`near_title`, `near_price`, `near_add_to_cart`
-
-</details>
-
-## Add-ons — wishlist style
-
-### Background
-
-Choose a color for background. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
-
-Default: `#ffffff`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_bg`. Type: `color`.
-
-</details>
-
-### Text/icon color
-
-Choose a color for text/icon color. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
-
-Default: `#111827`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_text`. Type: `color`.
-
-</details>
-
-### Border color
-
-Choose a color for border color. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
-
-Default: `#e5e7eb`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_border`. Type: `color`.
-
-</details>
-
-### Hover background
-
-Choose a color for hover background. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
-
-Default: `#f3f4f6`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_bg_hover`. Type: `color`.
-
-</details>
-
-### Hover text/icon
-
-Choose a color for hover text/icon. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
-
-Default: `#111827`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_text_hover`. Type: `color`.
-
-</details>
-
-### Hover border
-
-Choose a color for hover border. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
-
-Default: `#d1d5db`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_border_hover`. Type: `color`.
-
-</details>
-
-### Radius
-
-Drag the control to adjust radius. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `10`.
-
-Range: 0 to 24 ; step 1.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_radius`. Type: `range`.
-
-</details>
-
-### Border width
-
-Drag the control to adjust border width. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `1`.
-
-Range: 0 to 4 ; step 1.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_border_width`. Type: `range`.
-
-</details>
-
-### Padding Y
-
-Drag the control to adjust padding y. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `10`.
-
-Range: 6 to 18 ; step 1.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_pad_y`. Type: `range`.
-
-</details>
-
-### Padding X
-
-Drag the control to adjust padding x. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `10`.
-
-Range: 6 to 22 ; step 1.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_pad_x`. Type: `range`.
-
-</details>
-
-### Icon size
-
-Drag the control to adjust icon size. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `20`.
-
-Range: 14 to 28 ; step 1.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_icon_size`. Type: `range`.
-
-</details>
-
-### Icon/label gap
-
-Drag the control to adjust icon/label gap. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `8`.
-
-Range: 4 to 14 ; step 1.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_gap`. Type: `range`.
-
-</details>
-
 ## Add-ons — variant UI
 
 ### Enable variant UI enhancements
@@ -1564,6 +1366,54 @@ Options: Show selected value, Hide.
 Setting: `variant_label_mode`. Type: `select`.
 
 `show_selected_value`, `hide`
+
+</details>
+
+### Separate overview and configuration
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_layout`. Type: `checkbox`.
+
+</details>
+
+### Configuration heading
+
+Choose the value described below and preview the result.
+
+Default: `Choose the configuration. The price follows.`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `configuration_heading`. Type: `text`.
+
+</details>
+
+### Configuration introduction
+
+Choose the value described below and preview the result.
+
+Default: `Review the available options and confirm the details before choosing your setup.`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `configuration_text`. Type: `textarea`.
+
+</details>
+
+### Show option overview and image viewer caption
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `show_editorial_product_facts`. Type: `checkbox`.
 
 </details>
 

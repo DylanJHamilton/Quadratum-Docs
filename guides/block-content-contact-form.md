@@ -100,6 +100,8 @@ Setting: `email_placeholder`. Type: `text`.
 
 </details>
 
+## Phone field
+
 ### Show phone field
 
 Turn on “Show phone field” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
@@ -147,6 +149,8 @@ Default: `Your phone number`.
 Setting: `phone_placeholder`. Type: `text`.
 
 </details>
+
+## Subject field
 
 ### Show subject field
 
@@ -196,6 +200,8 @@ Setting: `subject_placeholder`. Type: `text`.
 
 </details>
 
+## Message field
+
 ### Message label
 
 Enter the message label. Replace sample wording with your own content; leave optional fields empty when you do not need them.
@@ -233,6 +239,8 @@ Range: 4 to 12 ; step 1.
 Setting: `message_rows`. Type: `range`.
 
 </details>
+
+## Consent and feedback
 
 ### Show consent checkbox
 

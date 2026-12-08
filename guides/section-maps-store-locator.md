@@ -371,6 +371,18 @@ Setting: `custom_border`. Type: `color`.
 
 </details>
 
+### Enable map (requires Theme Settings → Google Maps)
+
+Choose the value described below and preview the result.
+
+Default: `True`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `enable_map`. Type: `checkbox`.
+
+</details>
+
 ## Blocks you can add
 
 ### Location

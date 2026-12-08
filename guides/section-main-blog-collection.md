@@ -11,6 +11,24 @@ Collections.
 3. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 4. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Heading level
+
+Choose the value described below and preview the result.
+
+Use a section heading when a banner already provides the page heading.
+
+Default: `h1`.
+
+Options: Page heading (H1), Section heading (H2).
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `heading_level`. Type: `select`.
+
+`h1`, `h2`
+
+</details>
+
 ## Content
 
 ### Show blog title
@@ -34,6 +52,26 @@ Default: `True`.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `show_description`. Type: `checkbox`.
+
+</details>
+
+### Eyebrow
+
+Enter the eyebrow. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `eyebrow`. Type: `text`.
+
+</details>
+
+### Heading override
+
+Enter the heading override. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `heading_override`. Type: `text`.
 
 </details>
 

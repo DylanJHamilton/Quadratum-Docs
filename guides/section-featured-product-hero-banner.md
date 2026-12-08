@@ -11,7 +11,29 @@ Products.
 3. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 4. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
-Up to 4 blocks can be added.
+Up to 12 blocks can be added.
+
+### Accent heading line
+
+Enter the accent heading line. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `heading_accent`. Type: `text`.
+
+</details>
+
+### Show linked product caption
+
+Turn on “Show linked product caption” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `show_product_caption`. Type: `checkbox`.
+
+</details>
 
 ## Layout
 
@@ -21,13 +43,13 @@ Choose one of the supported options below for layout. Only the selected option a
 
 Default: `overlay`.
 
-Options: Overlay (text on image), Media left (image/product left), Media right (image/product right).
+Options: Overlay (text on image), Media left (image/product left), Media right (image/product right), Display typography with foreground media.
 
 <details><summary>Reference for connected builders</summary>
 
 Setting: `layout_variant`. Type: `select`.
 
-`overlay`, `media-left`, `media-right`
+`overlay`, `media-left`, `media-right`, `display`
 
 </details>
 
@@ -836,6 +858,226 @@ Default: `Featured product hero`.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `region_label`. Type: `text`.
+
+</details>
+
+### Enable shopping paths
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `enable_shopping_paths`. Type: `checkbox`.
+
+</details>
+
+### Path 1 name
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_1_label`. Type: `text`.
+
+</details>
+
+### Path 1 image
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_1_image`. Type: `image_picker`.
+
+</details>
+
+### Path 1 heading
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_1_heading`. Type: `text`.
+
+</details>
+
+### Path 1 description
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_1_copy`. Type: `textarea`.
+
+</details>
+
+### Path 2 name
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_2_label`. Type: `text`.
+
+</details>
+
+### Path 2 image
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_2_image`. Type: `image_picker`.
+
+</details>
+
+### Path 2 heading
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_2_heading`. Type: `text`.
+
+</details>
+
+### Path 2 description
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_2_copy`. Type: `textarea`.
+
+</details>
+
+### Path 3 name
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_3_label`. Type: `text`.
+
+</details>
+
+### Path 3 image
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_3_image`. Type: `image_picker`.
+
+</details>
+
+### Path 3 heading
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_3_heading`. Type: `text`.
+
+</details>
+
+### Path 3 description
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_3_copy`. Type: `textarea`.
+
+</details>
+
+### Path 1 fallback image URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_1_image_url`. Type: `url`.
+
+</details>
+
+### Path 2 fallback image URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_2_image_url`. Type: `url`.
+
+</details>
+
+### Path 3 fallback image URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_3_image_url`. Type: `url`.
+
+</details>
+
+### Shopping path products
+
+Choose the value described below and preview the result.
+
+Choose products in the same order as paths 1, 2 and 3.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `path_products`. Type: `product_list`.
+
+</details>
+
+### Foreground image
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `foreground_image`. Type: `image_picker`.
+
+</details>
+
+### Foreground image URL
+
+Choose the value described below and preview the result.
+
+Optional hosted image when no foreground image is selected.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `foreground_image_url`. Type: `url`.
+
+</details>
+
+### Display layout background
+
+Choose the value described below and preview the result.
+
+Default: `#202329`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `display_background`. Type: `color`.
+
+</details>
+
+### Display layout accent
+
+Choose the value described below and preview the result.
+
+Default: `#6048A8`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `display_accent`. Type: `color`.
 
 </details>
 

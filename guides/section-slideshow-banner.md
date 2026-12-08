@@ -347,6 +347,8 @@ Setting: `arrows_inset`. Type: `range`.
 
 </details>
 
+## Slide indicators
+
 ### Show dots under the slides
 
 Turn on “Show dots under the slides” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
@@ -424,6 +426,8 @@ Default: `#FFFFFF`.
 Setting: `dots_active_color`. Type: `color`.
 
 </details>
+
+## Progress indicator
 
 ### Show progress bar (autoplay)
 

@@ -543,6 +543,58 @@ Setting: `dot_border`. Type: `color`.
 
 </details>
 
+### First group of collections
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `primary_context`. Type: `collection_list`.
+
+</details>
+
+### Second group of collections
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `secondary_context`. Type: `collection_list`.
+
+</details>
+
+### Hide the current collection in this carousel
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `hide_current_collection`. Type: `checkbox`.
+
+</details>
+
+### Hide these links for the first group
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `primary_exclusions`. Type: `collection_list`.
+
+</details>
+
+### Hide these links for the second group
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `secondary_exclusions`. Type: `collection_list`.
+
+</details>
+
 ## Blocks you can add
 
 ### Slide

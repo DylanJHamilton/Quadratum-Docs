@@ -13,6 +13,44 @@ Products.
 5. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 6. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Show for this product only
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+Leave empty to use this section on every product.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `only_product`. Type: `product`.
+
+</details>
+
+### Choose one product per group
+
+Turn on “Choose one product per group” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
+
+Manual items with the same group label are alternatives. Leave off for standard bundles.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `slot_selection`. Type: `checkbox`.
+
+</details>
+
+### Section link anchor
+
+Enter the section link anchor. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+Use lowercase letters and hyphens, for example workday-system.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `anchor_id`. Type: `text`.
+
+</details>
+
 ## Source
 
 ### Bundle source mode
@@ -637,7 +675,7 @@ Setting: `trust_weight`. Type: `range`.
 
 Enter the empty title. Replace sample wording with your own content; leave optional fields empty when you do not need them.
 
-Default: `No bundle items configured`.
+Default: `This bundle is currently unavailable`.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -649,7 +687,7 @@ Setting: `empty_title`. Type: `text`.
 
 Enter the empty text. Replace sample wording with your own content; leave optional fields empty when you do not need them.
 
-Default: `Add bundle items via metaobject, blocks, or collection mode.`.
+Default: `Please check back for available items.`.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -1379,7 +1417,7 @@ Drag the control to adjust title line height. Use only the range and increments 
 
 Default: `1`.
 
-Range: 1 to 3 ; step 1.
+Range: 1 to 3 ; step 0.1.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -1447,7 +1485,7 @@ Drag the control to adjust meta line height. Use only the range and increments s
 
 Default: `1`.
 
-Range: 1 to 3 ; step 1.
+Range: 1 to 3 ; step 0.1.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -2155,6 +2193,8 @@ Setting: `summary_pad`. Type: `range`.
 
 </details>
 
+## Summary heading
+
 ### Summary title color
 
 Choose a color for summary title color. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
@@ -2208,6 +2248,8 @@ Range: 0 to 30 ; step 1.
 Setting: `summary_title_mb`. Type: `range`.
 
 </details>
+
+## Summary rows
 
 ### Rows gap
 
@@ -2316,6 +2358,8 @@ Range: 300 to 900 ; step 100.
 Setting: `summary_value_weight`. Type: `range`.
 
 </details>
+
+## Summary divider
 
 ### Divider color
 
@@ -2731,6 +2775,28 @@ Setting: `msg_err_text`. Type: `color`.
 
 </details>
 
+### Tab group
+
+Choose the value described below and preview the result.
+
+Adjacent bundle sections sharing this name form a tab group.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `corner_group`. Type: `text`.
+
+</details>
+
+### Tab label
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `corner_label`. Type: `text`.
+
+</details>
+
 ## Blocks you can add
 
 ### Bundle item
@@ -2816,6 +2882,18 @@ Enter the note (optional). Replace sample wording with your own content; leave o
 <details><summary>Reference for connected builders</summary>
 
 Setting: `note`. Type: `text`.
+
+</details>
+
+#### Selection group
+
+Enter the selection group. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+Items sharing this label become alternatives when group selection is enabled.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `slot_label`. Type: `text`.
 
 </details>
 

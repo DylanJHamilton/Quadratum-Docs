@@ -36,13 +36,13 @@ Choose one of the supported options below for layout. Only the selected option a
 
 Default: `split`.
 
-Options: Immersive hero, Image and story, Centered text, Left-aligned brief.
+Options: Immersive hero, Image and story, Centered text, Left-aligned brief, Page introduction, Editorial cards.
 
 <details><summary>Reference for connected builders</summary>
 
 Setting: `layout`. Type: `select`.
 
-`hero`, `split`, `text`, `brief`
+`hero`, `split`, `text`, `brief`, `intro`, `cards`
 
 </details>
 
@@ -97,6 +97,8 @@ Setting: `heading_tag`. Type: `select`.
 ### Story
 
 Use the rich text editor for paragraphs, lists, emphasis, and links. Use descriptive link text and headings in a logical order.
+
+Default: `<p>Share what makes your collection distinctive. Describe the materials, purpose or people behind your products.</p>`.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -168,6 +170,66 @@ Setting: `foreground`. Type: `color`.
 
 </details>
 
+### Text
+
+Choose the value described below and preview the result.
+
+Default: `<p>Consider the line, the proportion and one finishing object.</p>`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `text`. Type: `richtext`.
+
+</details>
+
+### Link label
+
+Choose the value described below and preview the result.
+
+Default: `Explore the edit`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `link_label`. Type: `text`.
+
+</details>
+
+### Show My Size button
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `show_my_size`. Type: `checkbox`.
+
+</details>
+
+### Text
+
+Choose the value described below and preview the result.
+
+Default: `#19191B`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `text_color`. Type: `color`.
+
+</details>
+
+### Overlay card text on photography
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `image_cards`. Type: `checkbox`.
+
+</details>
+
 ## Blocks you can add
 
 ### Story card
@@ -231,6 +293,30 @@ Select a Shopify destination or paste a valid URL. Use a descriptive button or l
 <details><summary>Reference for connected builders</summary>
 
 Setting: `link`. Type: `url`.
+
+</details>
+
+#### Heading
+
+
+
+Default: `A new perspective`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `heading`. Type: `text`.
+
+</details>
+
+#### Link label
+
+
+
+Default: `Explore`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `link_label`. Type: `text`.
 
 </details>
 

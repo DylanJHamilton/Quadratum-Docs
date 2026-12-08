@@ -1,4 +1,4 @@
-# 3rd party - powered by
+# Partner logos
 
 [All documentation](../README.md) · [Support](../SUPPORT.md)
 

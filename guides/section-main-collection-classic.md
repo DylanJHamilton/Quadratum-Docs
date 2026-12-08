@@ -1604,6 +1604,224 @@ Setting: `compare_spec_keys`. Type: `text`.
 
 </details>
 
+### Show collection image in introduction
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `show_collection_image`. Type: `checkbox`.
+
+</details>
+
+### Editorial catalog layout
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_layout`. Type: `checkbox`.
+
+</details>
+
+### Heading override
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `heading`. Type: `text`.
+
+</details>
+
+### Editorial introduction
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `introduction`. Type: `richtext`.
+
+</details>
+
+### Guidance 1: after product
+
+Choose the value described below and preview the result.
+
+Default: `3`.
+
+Range: 1 to 24 ; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_position_1`. Type: `range`.
+
+</details>
+
+### Guidance 1: heading
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_title_1`. Type: `text`.
+
+</details>
+
+### Guidance 1: text
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_copy_1`. Type: `richtext`.
+
+</details>
+
+### Guidance 1: link
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_url_1`. Type: `url`.
+
+</details>
+
+### Guidance 1: link label
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_label_1`. Type: `text`.
+
+</details>
+
+### Guidance 2: after product
+
+Choose the value described below and preview the result.
+
+Default: `9`.
+
+Range: 1 to 24 ; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_position_2`. Type: `range`.
+
+</details>
+
+### Guidance 2: heading
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_title_2`. Type: `text`.
+
+</details>
+
+### Guidance 2: text
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_copy_2`. Type: `richtext`.
+
+</details>
+
+### Guidance 2: link
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_url_2`. Type: `url`.
+
+</details>
+
+### Guidance 2: link label
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_label_2`. Type: `text`.
+
+</details>
+
+### Guide link
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `guide_url`. Type: `url`.
+
+</details>
+
+### Guide link label
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `guide_label`. Type: `text`.
+
+</details>
+
+### Browse collections link label
+
+Choose the value described below and preview the result.
+
+Default: `Browse collections`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `guide_collections_label`. Type: `text`.
+
+</details>
+
+### Collection guide image
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `guide_image`. Type: `image_picker`.
+
+</details>
+
+## Blocks you can add
+
+### Collection image
+
+#### Collection
+
+
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `collection`. Type: `collection`.
+
+</details>
+
+#### Introduction image
+
+
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `image`. Type: `image_picker`.
+
+</details>
+
 ## File reference
 
 `sections/main-collection-classic.liquid`

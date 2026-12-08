@@ -12,18 +12,6 @@ Content and merchandising.
 
 Legacy customer-account theme surface. Shopify owns authentication, account data and native form processing; current customer accounts are managed outside the theme. Tracking links require merchant configuration or native fulfillment data.
 
-### Tracking provider URL
-
-Enter the tracking provider url. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-HTTPS URL or store-relative path. No credentials or placeholders in the host. Optional {order}, {email}, {tracking} placeholders are encoded. Otherwise values are sent as order, email and tracking query parameters. Configure only a provider that accepts this contract. Blank disables the form.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `provider_url`. Type: `text`.
-
-</details>
-
 ### Heading
 
 Enter the heading. Replace sample wording with your own content; leave optional fields empty when you do not need them.
@@ -61,18 +49,6 @@ Options: Classic, Card, Split.
 Setting: `layout_style`. Type: `select`.
 
 `classic`, `card`, `split`
-
-</details>
-
-### Show tracking number field
-
-Turn on “Show tracking number field” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
-
-Default: `True`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `show_tracking_number_field`. Type: `checkbox`.
 
 </details>
 

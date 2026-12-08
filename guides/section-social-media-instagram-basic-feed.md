@@ -1,4 +1,4 @@
-# Social media · IG grid
+# Photo gallery
 
 [All documentation](../README.md) · [Support](../SUPPORT.md)
 

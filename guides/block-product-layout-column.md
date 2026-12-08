@@ -640,10 +640,6 @@ Setting: `show_mobile`. Type: `checkbox`.
 
 [Open the block guide](block-product-quantity-selector.md).
 
-### product-recently-purchased
-
-[Open the block guide](block-product-recently-purchased.md).
-
 ### product-related-products
 
 [Open the block guide](block-product-related-products.md).

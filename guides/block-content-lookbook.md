@@ -68,6 +68,8 @@ Setting: `cta_url`. Type: `url`.
 
 ## Lookbook items
 
+## Look 1
+
 ### Show item 1
 
 Turn on “Show item 1” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
@@ -141,6 +143,8 @@ Choose an existing product from Products. Edit its price, inventory, variants, a
 Setting: `product_1`. Type: `product`.
 
 </details>
+
+## Look 2
 
 ### Show item 2
 
@@ -216,6 +220,8 @@ Setting: `product_2`. Type: `product`.
 
 </details>
 
+## Look 3
+
 ### Show item 3
 
 Turn on “Show item 3” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
@@ -289,6 +295,8 @@ Choose an existing product from Products. Edit its price, inventory, variants, a
 Setting: `product_3`. Type: `product`.
 
 </details>
+
+## Look 4
 
 ### Show item 4
 

@@ -71,6 +71,18 @@ Setting: `padding_bottom`. Type: `range`.
 
 </details>
 
+### Show editorial sticky purchase bar
+
+Choose the value described below and preview the result.
+
+Default: `True`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_sticky_buy`. Type: `checkbox`.
+
+</details>
+
 ## Blocks you can add
 
 ### @app

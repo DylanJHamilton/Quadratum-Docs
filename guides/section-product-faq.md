@@ -11,6 +11,30 @@ Products.
 3. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 4. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Add FAQ structured data
+
+Choose the value described below and preview the result.
+
+Enable only for one FAQ section per page with visible questions and answers.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `enable_faq_schema`. Type: `checkbox`.
+
+</details>
+
+### Show for this product only
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `only_product`. Type: `product`.
+
+</details>
+
 ### Title
 
 Enter the title. Replace sample wording with your own content; leave optional fields empty when you do not need them.

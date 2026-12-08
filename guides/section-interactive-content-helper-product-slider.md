@@ -1181,6 +1181,56 @@ Setting: `dot_spacing`. Type: `range`.
 
 </details>
 
+### Enable comparison for editorial cards
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `enable_compare`. Type: `checkbox`.
+
+</details>
+
+### Comparison limit
+
+Choose the value described below and preview the result.
+
+Default: `3`.
+
+Range: 2 to 4 ; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `compare_limit`. Type: `range`.
+
+</details>
+
+### Editorial product cards (manual products)
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_cards`. Type: `checkbox`.
+
+</details>
+
+### Editorial product link label
+
+Choose the value described below and preview the result.
+
+Default: `Configure`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `configure_label`. Type: `text`.
+
+</details>
+
 ## Blocks you can add
 
 ### Manual product
@@ -1192,6 +1242,46 @@ Choose an existing product from Products. Edit its price, inventory, variants, a
 <details><summary>Reference for connected builders</summary>
 
 Setting: `product`. Type: `product`.
+
+</details>
+
+#### Editorial cutout image
+
+
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `image`. Type: `image_picker`.
+
+</details>
+
+#### Editorial cutout fallback URL
+
+
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `image_url`. Type: `url`.
+
+</details>
+
+#### Short display title
+
+
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `display_title`. Type: `text`.
+
+</details>
+
+#### Short descriptor
+
+
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `description`. Type: `text`.
 
 </details>
 

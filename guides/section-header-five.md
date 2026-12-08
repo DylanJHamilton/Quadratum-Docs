@@ -309,7 +309,7 @@ Create or edit a menu in Content > Menus, then select it here. Nest links to cre
 
 Used by Shopify customer accounts. Edit links in Content > Menus.
 
-Default: `customer-account-main-menu`.
+Default: `main-menu`.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -374,28 +374,6 @@ Setting: `show_cart_subtotal`. Type: `checkbox`.
 </details>
 
 ## Optional utility links
-
-### Show wishlist placeholder
-
-Turn on “Show wishlist placeholder” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
-
-Default: `False`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `show_wishlist`. Type: `checkbox`.
-
-</details>
-
-### Wishlist URL
-
-Select a Shopify destination or paste a valid URL. Use a descriptive button or link label. Empty destinations usually hide the associated action.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_url`. Type: `url`.
-
-</details>
 
 ### Show compare placeholder
 

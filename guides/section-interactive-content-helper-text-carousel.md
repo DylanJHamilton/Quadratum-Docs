@@ -719,6 +719,16 @@ Setting: `label`. Type: `text`.
 
 </details>
 
+#### Optional featured product (card carousel)
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `product`. Type: `product`.
+
+</details>
+
 #### Subtext
 
 Enter the subtext. Replace sample wording with your own content; leave optional fields empty when you do not need them.

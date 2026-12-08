@@ -10,6 +10,22 @@ Banners and imagery.
 2. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 3. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Heading level
+
+Choose one of the supported options below for heading level. Only the selected option applies; other settings can further customize its appearance.
+
+Default: `h2`.
+
+Options: H1, H2.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `heading_tag`. Type: `select`.
+
+`h1`, `h2`
+
+</details>
+
 Configure your real location, coverage and contact information. Native links open Google Maps; embeds load external content. The theme does not verify addresses, coverage, opening hours or service availability. Blank location fields do not select a sample place.
 
 ## Content
@@ -102,13 +118,13 @@ Choose one of the supported options below for map mode. Only the selected option
 
 Default: `static_image`.
 
-Options: Static image (recommended), Google maps embed (iframe), Coordinates (link fallback).
+Options: Static image (recommended), Google maps embed (iframe), Coordinates (link fallback), Illustrated street pattern (decorative).
 
 <details><summary>Reference for connected builders</summary>
 
 Setting: `mode`. Type: `select`.
 
-`static_image`, `embed`, `coords`
+`static_image`, `embed`, `coords`, `schematic`
 
 </details>
 

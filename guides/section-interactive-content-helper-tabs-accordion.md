@@ -11,6 +11,20 @@ Content and merchandising.
 3. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 4. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Add FAQ structured data
+
+Choose the value described below and preview the result.
+
+Enable only for one FAQ section per page with visible questions and answers.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `enable_faq_schema`. Type: `checkbox`.
+
+</details>
+
 ### Use short anchor links
 
 Turn on “Use short anchor links” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.

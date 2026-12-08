@@ -50,6 +50,18 @@ Setting: `description`. Type: `richtext`.
 
 ## Embed
 
+### Custom Liquid
+
+Choose the value described below and preview the result.
+
+Overrides the embed code below when used.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `custom_liquid`. Type: `liquid`.
+
+</details>
+
 ### Embed code
 
 Write the embed code. Keep paragraphs short and preview long text on mobile.

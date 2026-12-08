@@ -9,7 +9,7 @@ Theme Settings.
 1. Open Online Store > Themes > Customize, then select Theme Settings and Commerce defaults.
 2. Choose whether successful additions open the cart drawer, and which purchase surfaces trigger it. Disabling the drawer retains the native cart journey.
 3. Configure any free-shipping or reward milestones in Shopify before entering matching amounts here. Select an actual gift-wrap product if you offer it; the theme adds that product as a cart line.
-4. Wishlist controls store saved products in the shopper’s current browser. Choose a page using the wishlist template before enabling its navigation link.
+4. Use a Recently viewed section to show products previously opened in this browser.
 5. Set shared defaults here. A section with its own override may retain that override; select the section to adjust it.
 6. Preview a home, product, collection, and cart page before saving shared changes.
 
@@ -259,30 +259,6 @@ Setting: `checkout_note`. Type: `text`.
 
 </details>
 
-## Product card wishlist
-
-### Show wishlist on product cards
-
-Turn on “Show wishlist on product cards” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
-
-Default: `False`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `pcard_show_wishlist`. Type: `checkbox`.
-
-</details>
-
-### Wishlist page
-
-Choose an existing Shopify page. Edit the page’s content separately in Online Store > Pages.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_page`. Type: `page`.
-
-</details>
-
 ## Cart drawer extras
 
 ### Tier 1 amount
@@ -382,18 +358,6 @@ Select a product with one variant, no subscription, and a minimum quantity of on
 <details><summary>Reference for connected builders</summary>
 
 Setting: `cart_gift_wrap_product`. Type: `product`.
-
-</details>
-
-### Wishlist link override
-
-Select a Shopify destination or paste a valid URL. Use a descriptive button or link label. Empty destinations usually hide the associated action.
-
-Optional URL for a preview template or custom wishlist destination.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_link`. Type: `url`.
 
 </details>
 

@@ -2012,6 +2012,54 @@ Setting: `partial_label`. Type: `text`.
 
 </details>
 
+### Column 1 product
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+Uses the current product title, price, image and link when selected.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `column_1_product`. Type: `product`.
+
+</details>
+
+### Column 2 product
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+Uses the current product title, price, image and link when selected.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `column_2_product`. Type: `product`.
+
+</details>
+
+### Column 3 product
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+Uses the current product title, price, image and link when selected.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `column_3_product`. Type: `product`.
+
+</details>
+
+### Column 4 product
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+Uses the current product title, price, image and link when selected.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `column_4_product`. Type: `product`.
+
+</details>
+
 ## File reference
 
 `blocks/content-comparison-matrix.liquid`

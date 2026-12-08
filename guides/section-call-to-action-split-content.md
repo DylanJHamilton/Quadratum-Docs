@@ -146,6 +146,16 @@ Setting: `media_type`. Type: `select`.
 
 </details>
 
+### Theme image asset (optional)
+
+Enter the theme image asset (optional). Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `image_asset`. Type: `text`.
+
+</details>
+
 ### Image
 
 Select or upload an image. Add descriptive alt text and set its focal point in Shopify Files. Check the crop on both desktop and mobile; the image does not change the original file.
@@ -413,6 +423,192 @@ Default: `Promotional content`.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `region_label`. Type: `text`.
+
+</details>
+
+### Featured product list
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `products`. Type: `product_list`.
+
+</details>
+
+### Information panel instead of media
+
+Choose the value described below and preview the result.
+
+Use paragraphs with bold labels for specifications or configuration details.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `media_richtext`. Type: `richtext`.
+
+</details>
+
+### Animate product composition on scroll
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_enabled`. Type: `checkbox`.
+
+</details>
+
+### Composition description
+
+Choose the value described below and preview the result.
+
+Default: `Five products assembling into one workspace`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_label`. Type: `text`.
+
+</details>
+
+### Composition caption
+
+Choose the value described below and preview the result.
+
+Default: `Composed from individual products`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_caption`. Type: `text`.
+
+</details>
+
+### Cutout image 1
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_image_1`. Type: `image_picker`.
+
+</details>
+
+### Cutout image 1 fallback URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_url_1`. Type: `url`.
+
+</details>
+
+### Cutout image 2
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_image_2`. Type: `image_picker`.
+
+</details>
+
+### Cutout image 2 fallback URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_url_2`. Type: `url`.
+
+</details>
+
+### Cutout image 3
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_image_3`. Type: `image_picker`.
+
+</details>
+
+### Cutout image 3 fallback URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_url_3`. Type: `url`.
+
+</details>
+
+### Cutout image 4
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_image_4`. Type: `image_picker`.
+
+</details>
+
+### Cutout image 4 fallback URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_url_4`. Type: `url`.
+
+</details>
+
+### Cutout image 5
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_image_5`. Type: `image_picker`.
+
+</details>
+
+### Cutout image 5 fallback URL
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `assembly_url_5`. Type: `url`.
+
+</details>
+
+### Use product image collage
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `product_collage`. Type: `checkbox`.
+
+</details>
+
+### Show for shopping path
+
+Choose the value described below and preview the result.
+
+Default: `none`.
+
+Options: Always, Path 1 / Everything, Path 2, Path 3.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `shopping_path`. Type: `select`.
+
+`none`, `1`, `2`, `3`
 
 </details>
 

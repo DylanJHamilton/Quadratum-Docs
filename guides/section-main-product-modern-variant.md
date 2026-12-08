@@ -199,6 +199,42 @@ Setting: `padding_bottom`. Type: `range`.
 
 </details>
 
+### Show product section navigation
+
+Turn on “Show product section navigation” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `show_chapter_navigation`. Type: `checkbox`.
+
+</details>
+
+### Navigation label
+
+Enter the navigation label. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+Default: `Explore this product`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `chapter_navigation_label`. Type: `text`.
+
+</details>
+
+### Overview label
+
+Enter the overview label. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+Default: `Overview`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `overview_label`. Type: `text`.
+
+</details>
+
 ## Blocks you can add
 
 ### @app
@@ -684,144 +720,6 @@ Default: `#ffffff`.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `button_text_color`. Type: `color`.
-
-</details>
-
-#### Text color
-
-Choose a color for text color. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
-
-Default: `#111111`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `text_color`. Type: `color`.
-
-</details>
-
-#### Font size
-
-Drag the control to adjust font size. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `18`.
-
-Range: 12 to 60 px; step 1.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `font_size`. Type: `range`.
-
-</details>
-
-#### Font weight
-
-Choose one of the supported options below for font weight. Only the selected option applies; other settings can further customize its appearance.
-
-Default: `600`.
-
-Options: Normal, Medium, Semi bold, Bold.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `font_weight`. Type: `select`.
-
-`400`, `500`, `600`, `700`
-
-</details>
-
-#### Bottom spacing
-
-Drag the control to adjust bottom spacing. Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
-
-Default: `16`.
-
-Range: 0 to 60 px; step 4.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `margin_bottom`. Type: `range`.
-
-</details>
-
-### Wishlist button
-
-#### Button size
-
-Choose one of the supported options below for button size. Only the selected option applies; other settings can further customize its appearance.
-
-Default: `medium`.
-
-Options: Small, Medium, Large.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `button_size`. Type: `select`.
-
-`small`, `medium`, `large`
-
-</details>
-
-#### Save mode
-
-Choose one of the supported options below for save mode. Only the selected option applies; other settings can further customize its appearance.
-
-Default: `product`.
-
-Options: By product, By variant.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `wishlist_mode`. Type: `select`.
-
-`product`, `variant`
-
-</details>
-
-#### Label (add)
-
-Enter the label (add). Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `Add to wishlist`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `label_add`. Type: `text`.
-
-</details>
-
-#### Label (remove)
-
-Enter the label (remove). Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `Remove from wishlist`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `label_remove`. Type: `text`.
-
-</details>
-
-#### Icon (inactive)
-
-Enter the icon (inactive). Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `♡`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `icon_inactive`. Type: `text`.
-
-</details>
-
-#### Icon (active)
-
-Enter the icon (active). Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `♥`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `icon_active`. Type: `text`.
 
 </details>
 

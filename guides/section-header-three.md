@@ -302,7 +302,7 @@ Create or edit a menu in Content > Menus, then select it here. Nest links to cre
 
 Used by Shopify customer accounts. Edit links in Content > Menus.
 
-Default: `customer-account-main-menu`.
+Default: `main-menu`.
 
 <details><summary>Reference for connected builders</summary>
 

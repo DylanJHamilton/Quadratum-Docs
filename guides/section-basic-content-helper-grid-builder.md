@@ -937,6 +937,18 @@ Setting: `item_border_opacity`. Type: `range`.
 
 </details>
 
+### Use scrolling chapter layout
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `chapter_layout`. Type: `checkbox`.
+
+</details>
+
 ## Blocks you can add
 
 ### Item

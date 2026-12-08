@@ -371,7 +371,7 @@ Create or edit a menu in Content > Menus, then select it here. Nest links to cre
 
 Used by Shopify customer accounts. Edit links in Content > Menus.
 
-Default: `customer-account-main-menu`.
+Default: `main-menu`.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -667,11 +667,39 @@ Drag the control to adjust mega menu font size. Use only the range and increment
 
 Default: `14`.
 
-Range: 12 to 18 px; step 1.
+Range: 12 to 28 px; step 1.
 
 <details><summary>Reference for connected builders</summary>
 
 Setting: `dropdown_font_size`. Type: `range`.
+
+</details>
+
+### Column heading size
+
+Choose the value described below and preview the result.
+
+Default: `15`.
+
+Range: 11 to 32 px; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `mega_heading_size`. Type: `range`.
+
+</details>
+
+### Promo label size
+
+Choose the value described below and preview the result.
+
+Default: `11`.
+
+Range: 11 to 24 px; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `promo_label_size`. Type: `range`.
 
 </details>
 

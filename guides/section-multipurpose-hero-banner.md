@@ -211,6 +211,48 @@ Setting: `dot_style`. Type: `select`.
 
 </details>
 
+### Show routine picker
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `show_routine_picker`. Type: `checkbox`.
+
+</details>
+
+### Routine eyebrow
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `routine_label`. Type: `text`.
+
+</details>
+
+### Routine introduction
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `routine_intro`. Type: `text`.
+
+</details>
+
+### Highlighted ending of routine heading
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `routine_emphasis`. Type: `text`.
+
+</details>
+
 ## Blocks you can add
 
 ### Slide
@@ -836,6 +878,16 @@ Options: Luxury, Elegant, Outline.
 Setting: `cta2_variant`. Type: `select`.
 
 `luxury`, `elegant`, `outline`
+
+</details>
+
+#### Routine time label
+
+
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `routine_time`. Type: `text`.
 
 </details>
 

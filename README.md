@@ -33,11 +33,12 @@ Start with the relevant component guide below. Its setting reference lists the e
 
 ## Theme Settings
 
-13 guides.
+14 guides.
 
 - [404 Settings](guides/settings-8.md)
 - [Branding](guides/settings-2.md)
 - [Commerce defaults](guides/settings-6.md)
+- [Device storefront](guides/settings-14.md)
 - [Footer](guides/settings-5.md)
 - [Header](guides/settings-4.md)
 - [Integrations](guides/settings-10.md)
@@ -51,17 +52,15 @@ Start with the relevant component guide below. Its setting reference lists the e
 
 ## Sections
 
-158 guides.
+156 guides.
 
 - [3D tour - media showcase](guides/section-interactive-content-helper-3d-tour-media-showcase.md)
 - [3P - affiliate program](guides/section-3rd-party-affiliate-program-cta.md)
 - [3P - fulfillment timeline](guides/section-3rd-party-shipping-explainer.md)
 - [3P - marketing funnel](guides/section-3rd-party-marketing-funnel-cta-strip.md)
 - [3P - metaobjects](guides/section-3rd-party-metaobject-supplier.md)
-- [3P - order tracking](guides/section-3rd-party-order-tracking.md)
 - [3P - partner strip](guides/section-3rd-party-partner-fulfillment-strip.md)
 - [3rd party - partner logos](guides/section-3rd-party-dropshipping-logo-carousel.md)
-- [3rd party - powered by](guides/section-3rd-party-powered-by.md)
 - [3rd party - regions](guides/section-3rd-party-region-availability.md)
 - [3rd party - warehouse](guides/section-3rd-party-warehouse-merch.md)
 - [Account main activate](guides/section-account-main-account-activate.md)
@@ -113,6 +112,7 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Editorial footer](guides/section-footer-three.md)
 - [Editorial header](guides/section-header-three.md)
 - [Editorial story](guides/section-editorial-story.md)
+- [Facebook page link](guides/section-social-media-facebook-feed.md)
 - [Featured - prod spotlight](guides/section-featured-content-product-spotlight-row.md)
 - [Featured blog](guides/section-featured-content-blog-spotlight.md)
 - [Featured collection](guides/section-featured-content-collection-spotlight.md)
@@ -161,7 +161,10 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Mega menu header](guides/section-header-two.md)
 - [Multipurpose hero banner](guides/section-multipurpose-hero-banner.md)
 - [Offers • hero](guides/section-special-offers-banner.md)
+- [Order help](guides/section-3rd-party-order-tracking.md)
+- [Partner logos](guides/section-3rd-party-powered-by.md)
 - [Password page](guides/section-main-password.md)
+- [Photo gallery](guides/section-social-media-instagram-basic-feed.md)
 - [Pickup availability](guides/section-pickup-availability.md)
 - [Portfolio display](guides/section-interactive-content-helper-portfolio-grid.md)
 - [Product block section](guides/section-product-block-section.md)
@@ -174,8 +177,7 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Product reviews](guides/section-product-reviews.md)
 - [Product slides](guides/section-interactive-content-helper-product-slider.md)
 - [Product story](guides/section-product-story.md)
-- [Product wishlist](guides/section-product-wishlist.md)
-- [Referral program](guides/section-3rd-party-rewards-program-cta.md)
+- [Program link](guides/section-3rd-party-rewards-program-cta.md)
 - [Section divider](guides/section-basic-content-helper-section-divider.md)
 - [Service process - list](guides/section-interactive-content-helper-service-process-steps.md)
 - [Services list](guides/section-interactive-content-helper-services-list-grid.md)
@@ -184,7 +186,6 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Slideshow banner](guides/section-slideshow-banner.md)
 - [Social - LI highlight](guides/section-social-media-linkedin-company-highlight.md)
 - [Social - Pinterest board](guides/section-social-media-pinterest-grid.md)
-- [Social media - FB basic](guides/section-social-media-facebook-feed.md)
 - [Social media - icon row](guides/section-social-media-social-icons.md)
 - [Social media - micro post](guides/section-social-media-micro-post-strip.md)
 - [Social media - profile](guides/section-social-media-profile-card.md)
@@ -193,7 +194,6 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Social media - share link](guides/section-social-media-social-share.md)
 - [Social media - UGC wall](guides/section-social-media-ugc-hashtag-gallery.md)
 - [Social media - YT grid](guides/section-social-media-youtube-grid.md)
-- [Social media · IG grid](guides/section-social-media-instagram-basic-feed.md)
 - [Social media – videos](guides/section-social-media-short-video-rail.md)
 - [Split content — banner](guides/section-split-banner.md)
 - [Standout banner](guides/section-standout-hero-banner.md)
@@ -210,11 +210,10 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Transparent hero banner](guides/section-transparent-hero-banner.md)
 - [Video hero banner](guides/section-video-hero-banner.md)
 - [Web3 banner](guides/section-web3-hero-banner.md)
-- [Wishlist card renderer](guides/section-product-wishlist-card-renderer.md)
 
 ## Blocks
 
-102 guides.
+101 guides.
 
 - [Alert / notice](guides/block-content-alert.md)
 - [Anchor navigation](guides/block-content-anchor-navigation.md)
@@ -307,7 +306,6 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Product variant picker](guides/block-product-variant-picker.md)
 - [Product vendor](guides/block-product-vendor.md)
 - [Quote](guides/block-content-quote.md)
-- [Recently purchased](guides/block-product-recently-purchased.md)
 - [Recently viewed products](guides/block-content-recently-viewed-products.md)
 - [Rich text](guides/block-content-rich-text.md)
 - [Scrolling text](guides/block-content-scrolling-text.md)

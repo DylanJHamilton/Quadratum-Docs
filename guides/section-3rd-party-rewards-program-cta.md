@@ -1,4 +1,4 @@
-# Referral program
+# Program link
 
 [All documentation](../README.md) · [Support](../SUPPORT.md)
 

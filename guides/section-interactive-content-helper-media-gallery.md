@@ -221,7 +221,7 @@ Setting: `cap_tag_fg`. Type: `color`.
 
 Choose a color for tag background (hover/focus). Check the paired background or text color: body text needs readable contrast, including hover and focus states.
 
-Default: `#ff4da6`.
+Default: `#e5e7eb`.
 
 <details><summary>Reference for connected builders</summary>
 

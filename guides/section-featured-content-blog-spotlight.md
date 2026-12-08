@@ -983,7 +983,7 @@ Setting: `empty_heading`. Type: `text`.
 
 Enter the empty text. Replace sample wording with your own content; leave optional fields empty when you do not need them.
 
-Default: `Publish posts to see highlights appear here. This module stays editorial — not a full feed.`.
+Default: `Check back for new stories.`.
 
 <details><summary>Reference for connected builders</summary>
 

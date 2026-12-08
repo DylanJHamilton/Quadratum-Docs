@@ -1315,6 +1315,8 @@ Setting: `product_hover_actions_visibility`. Type: `select`.
 
 </details>
 
+## Product actions
+
 ### Actions layout
 
 Choose one of the supported options below for actions layout. Only the selected option applies; other settings can further customize its appearance.
@@ -1402,6 +1404,8 @@ Setting: `product_quick_view_placement`. Type: `select`.
 `overlay`, `below_content`, `both`, `none`
 
 </details>
+
+## Badges and typography
 
 ### Show product badges
 
@@ -1494,6 +1498,8 @@ Default: `600`.
 Setting: `product_price_weight`. Type: `text`.
 
 </details>
+
+## Product buttons
 
 ### Button style
 

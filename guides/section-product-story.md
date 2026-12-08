@@ -13,6 +13,18 @@ Products.
 5. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 6. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Show for this product only
+
+Choose an existing product from Products. Edit its price, inventory, variants, and media in the product record; this control chooses what the section displays.
+
+Leave empty to use this section on every product.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `only_product`. Type: `product`.
+
+</details>
+
 ## Content
 
 ### Title
@@ -45,13 +57,13 @@ Choose one of the supported options below for story source. Only the selected op
 
 Default: `metafield`.
 
-Options: Manual (blocks), Product metafield, Metaobject reference.
+Options: Manual (blocks), Product metafield, Metaobject reference, Current product description.
 
 <details><summary>Reference for connected builders</summary>
 
 Setting: `source`. Type: `select`.
 
-`manual`, `metafield`, `metaobject`
+`manual`, `metafield`, `metaobject`, `product`
 
 </details>
 
@@ -482,6 +494,20 @@ Default: `#111111`.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `timeline_dot_color`. Type: `color`.
+
+</details>
+
+### Product story image index (starts at zero)
+
+Drag the control to adjust product story image index (starts at zero). Use only the range and increments shown below. Preview at mobile and desktop widths after changing spacing or dimensions.
+
+Default: `7`.
+
+Range: 0 to 12 ; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `product_image_index`. Type: `range`.
 
 </details>
 

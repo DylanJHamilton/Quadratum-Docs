@@ -11,6 +11,18 @@ Content and merchandising.
 3. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 4. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Anchor ID
+
+Enter the anchor id. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+Optional unique name for links to this section.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `anchor_id`. Type: `text`.
+
+</details>
+
 ### Show merchant page title and content
 
 Turn on “Show merchant page title and content” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.

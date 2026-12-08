@@ -829,6 +829,66 @@ Setting: `extra_height`. Type: `range`.
 
 </details>
 
+### Featured piece
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_hotspot_product`. Type: `product`.
+
+</details>
+
+### Horizontal position
+
+Choose the value described below and preview the result.
+
+Default: `70`.
+
+Range: 10 to 90 %; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_hotspot_x`. Type: `range`.
+
+</details>
+
+### Vertical position
+
+Choose the value described below and preview the result.
+
+Default: `45`.
+
+Range: 10 to 90 %; step 1.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `editorial_hotspot_y`. Type: `range`.
+
+</details>
+
+### Use the current collection title and image
+
+Choose the value described below and preview the result.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `use_collection_content`. Type: `checkbox`.
+
+</details>
+
+### Optional collection title prefix to omit
+
+Choose the value described below and preview the result.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `collection_title_prefix`. Type: `text`.
+
+</details>
+
 ## Blocks you can add
 
 ### Background slide

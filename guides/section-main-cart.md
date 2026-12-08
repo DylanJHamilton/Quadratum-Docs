@@ -11,6 +11,16 @@ Store essentials.
 3. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 4. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
+### Cart introduction
+
+Enter the cart introduction. Replace sample wording with your own content; leave optional fields empty when you do not need them.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `review_intro`. Type: `text`.
+
+</details>
+
 ### Show cart title
 
 Turn on “Show cart title” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
@@ -700,6 +710,18 @@ Range: 0 to 120 ; step 4.
 <details><summary>Reference for connected builders</summary>
 
 Setting: `section_padding`. Type: `range`.
+
+</details>
+
+### Show order note
+
+Turn on “Show order note” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
+
+Default: `False`.
+
+<details><summary>Reference for connected builders</summary>
+
+Setting: `show_order_note`. Type: `checkbox`.
 
 </details>
 

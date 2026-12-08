@@ -1,4 +1,4 @@
-# 3P - order tracking
+# Order help
 
 [All documentation](../README.md) · [Support](../SUPPORT.md)
 
@@ -6,11 +6,11 @@ Content and merchandising.
 
 ## Add and configure
 
-1. Open Online Store > Themes > Customize for an unpublished copy. Choose the page template, select Add section, and choose 3P - order tracking.
+1. Open Online Store > Themes > Customize for an unpublished copy. Choose the page template, select Add section, and choose Order help.
 2. Connect your own content and media before adjusting layout, typography, color, and spacing. Section overrides take priority where the section offers them.
 3. Preview desktop and mobile, test any links or controls, and save. Publish only after reviewing the complete customer journey.
 
-Redirect helper only. Configure your order-help page or provider URL. It does not authenticate customers or retrieve order/shipment data. Enable email only if required by the provider; values are sent in the destination URL.
+Directs customers to their account or their order confirmation email.
 
 ### Enable section
 
@@ -66,7 +66,7 @@ Setting: `heading`. Type: `text`.
 
 Use the rich text editor for paragraphs, lists, emphasis, and links. Use descriptive link text and headings in a logical order.
 
-Default: `<p>Enter your tracking details to open the configured order-help or tracking service.</p>`.
+Default: `<p>Find your purchase and its latest fulfillment details.</p>`.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -74,85 +74,11 @@ Setting: `body`. Type: `richtext`.
 
 </details>
 
-## Inputs
-
-### Ask for email address
-
-Turn on “Ask for email address” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
-
-Default: `False`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `show_email_field`. Type: `checkbox`.
-
-</details>
-
-### Tracking field label
-
-Enter the tracking field label. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `Order number or tracking ID`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `tracking_label`. Type: `text`.
-
-</details>
-
-### Tracking field placeholder
-
-Enter the tracking field placeholder. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `e.g. #1234 or 1Z999...`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `tracking_placeholder`. Type: `text`.
-
-</details>
-
-### Tracking helper text
-
-Enter the tracking helper text. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `Example: #1234, 9400 1000 0000 0000 0000, or 1Z…`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `tracking_helper`. Type: `text`.
-
-</details>
-
-### Email field label
-
-Enter the email field label. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `Email address`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `email_label`. Type: `text`.
-
-</details>
-
-### Email field placeholder
-
-Enter the email field placeholder. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `you@example.com`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `email_placeholder`. Type: `text`.
-
-</details>
-
 ### Button label
 
 Enter the button label. Replace sample wording with your own content; leave optional fields empty when you do not need them.
 
-Default: `Track my order`.
+Default: `View my orders`.
 
 <details><summary>Reference for connected builders</summary>
 
@@ -209,94 +135,6 @@ Options: Primary, Secondary, Ghost.
 Setting: `button_style`. Type: `select`.
 
 `primary`, `secondary`, `ghost`
-
-</details>
-
-### Open destination in new tab
-
-Turn on “Open destination in new tab” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
-
-Default: `False`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `open_in_new_tab`. Type: `checkbox`.
-
-</details>
-
-## Mode and routing
-
-### Tracking mode
-
-Choose one of the supported options below for tracking mode. Only the selected option applies; other settings can further customize its appearance.
-
-Default: `shopify_help`.
-
-Options: Send to Shopify order help / status page, Redirect to external tracking URL pattern.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `mode`. Type: `select`.
-
-`shopify_help`, `external_pattern`
-
-</details>
-
-## Shopify help mode
-
-### Shopify order help URL
-
-Select a Shopify destination or paste a valid URL. Use a descriptive button or link label. Empty destinations usually hide the associated action.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `shopify_help_url`. Type: `url`.
-
-</details>
-
-### Append tracking ID as query parameter
-
-Turn on “Append tracking ID as query parameter” to apply that behavior. Turn it off to remove that behavior. Other settings can affect whether the result is visible; check the section preview after changing it.
-
-Default: `False`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `shopify_help_append_query`. Type: `checkbox`.
-
-</details>
-
-### Query parameter name
-
-Enter the query parameter name. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-Default: `tracking`.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `shopify_help_query_param`. Type: `text`.
-
-</details>
-
-## External pattern mode
-
-### External tracking URL pattern
-
-Enter the external tracking url pattern. Replace sample wording with your own content; leave optional fields empty when you do not need them.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `external_pattern_url`. Type: `text`.
-
-</details>
-
-### Order help URL (no-JS / invalid pattern fallback)
-
-Select a Shopify destination or paste a valid URL. Use a descriptive button or link label. Empty destinations usually hide the associated action.
-
-<details><summary>Reference for connected builders</summary>
-
-Setting: `external_fallback_url`. Type: `url`.
 
 </details>
 

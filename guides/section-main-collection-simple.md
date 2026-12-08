@@ -492,6 +492,8 @@ Setting: `price_font_size`. Type: `range`.
 
 </details>
 
+## Card surface
+
 ### Card background
 
 Choose a color for card background. Check the paired background or text color: body text needs readable contrast, including hover and focus states.
@@ -531,6 +533,8 @@ Setting: `card_border_style`. Type: `select`.
 `none`, `solid`, `dashed`, `dotted`
 
 </details>
+
+## Card buttons
 
 ### Button background
 
