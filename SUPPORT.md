@@ -6,7 +6,7 @@
 
 Email [dylan@bestwebsitebuildergroup.com](mailto:dylan@bestwebsitebuildergroup.com) for pre-purchase questions, setup help, and reproducible theme errors.
 
-Use the [public Quadratum support form](https://docs.google.com/forms/d/e/1FAIpQLSdVYnnNyXSKScx3Ub8_Yq5X7s0z6OXdlQ6-7acODRUi0iAPHw/viewform). You do not need a Shopify preview password or Google sign-in to submit a request.
+Use the [public Quadratum support form](https://script.google.com/macros/s/AKfycby5yFswOXcIM4j-Mcw2OH4LKHecZDMACFSosR-WdE0Egdphk65fzPdHtd0HnQiR5blo/exec). You do not need a Shopify preview password or Google sign-in to submit a request.
 
 TinkerRune responds within two business days. Form responses are used to handle your support request; do not include confidential store or customer data.
 
