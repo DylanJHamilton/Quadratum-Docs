@@ -22,7 +22,7 @@ Learn how to configure your theme, choose templates, and use every section, bloc
         <details><summary>Images, video, and focal points</summary><p>Upload clear source images in Shopify Files. Set alt text and the focal point there or through the image picker. Select mobile imagery where a section offers it. Use a deliberate crop and compare portrait, square, and wide images before choosing a ratio.</p><p>Product rich media comes from the product’s Media area. Video should have a useful poster and playback controls. Reduced-motion preferences are respected by supported theme animation features.</p></details>
         <details><summary>Typography, color, spacing, and overrides</summary><p>Set heading and body fonts in Theme Settings → Branding. Shared spacing and container values establish the page rhythm. Section padding controls space around a section; gaps control space between its children.</p><p>Choose foreground and background colors together. Check body text, secondary text, buttons, hover states, and keyboard focus. When a global change appears to have no effect, inspect the section’s own color or typography override.</p></details>
         <details><summary>Metafields and reusable product information</summary><p>Start with manual content. For reusable data, create a suitable definition in Shopify Settings → Custom data, fill it on the product, and connect it using the dynamic-source control or the section’s namespace and key fields.</p><p>Advanced reference modes read a product metafield containing a metaobject reference or list. The theme does not install custom definitions. A missing definition produces no reference content; use the manual alternative until your data exists.</p></details>
-        <details><summary>Cart, promotions, and saved products</summary><p>Choose cart behavior in Theme Settings → Commerce defaults. Test quantity changes, unavailable products, selling plans, and line item information. Free-shipping progress and reward labels must correspond to real rules configured in Shopify.</p><p>Saved products use this browser’s local storage. They are not a customer-account service and do not sync between devices. Clearing browser data removes the saved list.</p></details>
+        <details><summary>Cart and promotions</summary><p>Choose cart behavior in Theme Settings → Commerce defaults. Test quantity changes, unavailable products, selling plans, and line item information. Free-shipping progress and reward labels must correspond to real rules configured in Shopify.</p></details>
         <details><summary>Popup, search, and customer accounts</summary><p>Configure newsletter popup content and frequency in Theme Settings, and confirm mobile behavior before enabling it. Search can display products, articles, pages, and predictive collection suggestions. Customer account behavior is provided by Shopify when accounts are enabled.</p><p>Preview newsletter and contact messages using your actual store configuration. A successful visual preview does not prove email delivery.</p></details>
         <details><summary>Build with ChatGPT or Claude</summary><p>Give your assistant your business, catalog, brand direction, and required pages. Ask it to read only the relevant section and block schemas, use existing controls, and work in an unpublished copy. Theme-file access must be explicitly supported by your connector; catalog access alone does not provide it.</p><p>Use the <a href="#working-with-connected-builders">builder reference</a> for exact file and setting names. Review generated content, links, and purchases yourself before publishing. No token-saving benchmark or platform endorsement is claimed.</p></details>
         <details><summary>Update safely and ask for help</summary><p>Duplicate the theme before updating or editing code. Record the theme version, template, section, and steps that reproduce an issue. Theme support can address setup questions and reproducible theme bugs. Custom code, third-party apps, and store operations may need separate assistance.</p><p>Use the <a href="SUPPORT.md">support form</a> and include the affected page and screenshots. Do not send passwords, access tokens, payment data, or customer details.</p></details>
@@ -33,7 +33,7 @@ Start with the relevant component guide below. Its setting reference lists the e
 
 ## Theme Settings
 
-14 guides.
+15 guides.
 
 - [404 Settings](guides/settings-8.md)
 - [Branding](guides/settings-2.md)
@@ -46,13 +46,14 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Media settings](guides/settings-9.md)
 - [Performance settings](guides/settings-12.md)
 - [Popups](guides/settings-11.md)
+- [Routine storefront](guides/settings-15.md)
 - [Search settings](guides/settings-7.md)
 - [Theme settings](guides/settings-1.md)
 - [User interface](guides/settings-3.md)
 
 ## Sections
 
-156 guides.
+171 guides.
 
 - [3D tour - media showcase](guides/section-interactive-content-helper-3d-tour-media-showcase.md)
 - [3P - affiliate program](guides/section-3rd-party-affiliate-program-cta.md)
@@ -109,8 +110,21 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Department footer](guides/section-footer-five.md)
 - [Department header](guides/section-header-five.md)
 - [Documentation hub](guides/section-documentation-hub.md)
+- [Editorial campaigns](guides/section-editorial-campaign.md)
+- [Editorial collection nav](guides/section-editorial-collection-navigation.md)
+- [Editorial color index](guides/section-editorial-color-index.md)
+- [Editorial colorway focus](guides/section-editorial-colorway-spotlight.md)
+- [Editorial edits overview](guides/section-editorial-edits-overview.md)
 - [Editorial footer](guides/section-footer-three.md)
+- [Editorial four moves](guides/section-editorial-method.md)
+- [Editorial header](guides/section-editorial-header.md)
 - [Editorial header](guides/section-header-three.md)
+- [Editorial image stories](guides/section-editorial-image-stories.md)
+- [Editorial look composer](guides/section-editorial-look.md)
+- [Editorial lookbook](guides/section-editorial-lookbook.md)
+- [Editorial product details](guides/section-editorial-product-details.md)
+- [Editorial product story](guides/section-editorial-product-story.md)
+- [Editorial shoppable story](guides/section-editorial-shoppable-story.md)
 - [Editorial story](guides/section-editorial-story.md)
 - [Facebook page link](guides/section-social-media-facebook-feed.md)
 - [Featured - prod spotlight](guides/section-featured-content-product-spotlight-row.md)
@@ -131,6 +145,7 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Forms – quote (full)](guides/section-form-quote-full.md)
 - [Hero banner - classic](guides/section-hero-banner.md)
 - [Hero banner - grid based](guides/section-grid-banner.md)
+- [Illustrated neighborhood](guides/section-illustrated-neighborhood.md)
 - [Inquiry with benefits](guides/section-3rd-party-crm-form-funnel-embed.md)
 - [Interactive cards engine](guides/section-interactive-content-helper-cards.md)
 - [Interactive countdown](guides/section-interactive-content-helper-countdown-and-progress.md)
@@ -181,6 +196,7 @@ Start with the relevant component guide below. Its setting reference lists the e
 - [Section divider](guides/section-basic-content-helper-section-divider.md)
 - [Service process - list](guides/section-interactive-content-helper-service-process-steps.md)
 - [Services list](guides/section-interactive-content-helper-services-list-grid.md)
+- [Shop by finish](guides/section-finish-discovery.md)
 - [Showroom campaign](guides/section-showroom-campaign.md)
 - [Simple footer](guides/section-footer-one.md)
 - [Slideshow banner](guides/section-slideshow-banner.md)
